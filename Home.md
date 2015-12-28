@@ -6,3 +6,5 @@ Actualmente en el wiki tenemos las siguientes páginas disponibles:
 [Introducción](https://github.com/R2Builder/ros/wiki/Introducción)
 
 [Pila de control del Astromech](https://github.com/R2Builder/ros/wiki/Astrodroid-Stack)
+
+[Instalación de Eclipse](https://github.com/R2Builder/ros/wiki/IDE)
